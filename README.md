@@ -280,7 +280,7 @@ The OpenWeather API key is **not committed** to GitHub.
 
 # 👨‍💻 Author
 
-**Dheeraj Yadav**
+**Sachin Rawat**
 
 ApexPlanet Software Pvt. Ltd. Internship Project – Task 4
 
